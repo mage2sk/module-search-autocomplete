@@ -2,7 +2,7 @@
     "name": "mage2kishan/module-search-autocomplete",
     "description": "Engine-agnostic, bot-hardened, cached search autocomplete for Magento 2 and Hyva. Searches products, categories and CMS pages via the configured Magento search engine (Elasticsearch 7 / 8 / OpenSearch / MySQL fallback). Includes 9 layers of bot protection, dynamic catalog-derived synonym matching, dedicated cache type, popular and recent searches, full keyboard navigation and accessible markup. Works on stock Luma and Hyva theme out of the box.",
     "type": "magento2-module",
-    "version": "1.1.8",
+    "version": "1.1.9",
     "license": "MIT",
     "keywords": [
         "magento2",
@@ -30,7 +30,7 @@
         }
     ],
     "require": {
-        "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0",
+        "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0",
         "mage2kishan/module-core": "^1.0",
         "magento/framework": "^103.0",
         "magento/module-backend": "^102.0",
