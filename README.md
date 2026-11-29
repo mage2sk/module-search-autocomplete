@@ -226,7 +226,7 @@ The module creates no database tables. Values saved under `panth_searchautocompl
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-search-autocomplete.html](https://kishansavaliya.com/magento-2-search-autocomplete.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-search-autocomplete/issues](https://github.com/mage2sk/module-search-autocomplete/issues)
 
