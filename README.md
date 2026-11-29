@@ -230,6 +230,10 @@ The module creates no database tables. Values saved under `panth_searchautocompl
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-search-autocomplete/issues](https://github.com/mage2sk/module-search-autocomplete/issues)
 
+## Community
+
+Join [CTRL + ALT + AI](https://discord.gg/jkpZJfQGYP), a free Discord community to share prompts, compare AI tools, and learn from real experiments with agents and automation.
+
 ## Documentation
 
 [USER_GUIDE.md](USER_GUIDE.md) is written for store administrators and covers installation, verifying the extension is active, every configuration group, cache settings, bot and abuse prevention, the in-admin documentation page, setting up search synonyms, adding searchable attributes, troubleshooting and a CLI reference.
