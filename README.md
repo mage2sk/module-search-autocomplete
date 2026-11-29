@@ -33,7 +33,7 @@ Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed 
 |---|---|
 | Magento Open Source | 2.4.4 to 2.4.8 (as published on the product page) |
 | Adobe Commerce | 2.4.4 to 2.4.8 (as published on the product page) |
-| PHP | 8.1, 8.2, 8.3, 8.4 (`~8.1.0||~8.2.0||~8.3.0||~8.4.0`) |
+| PHP | 8.1, 8.2, 8.3, 8.4, 8.5 (`~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0`) |
 | Themes | Hyva, Luma |
 
 Composer constraints on Magento packages: `magento/framework ^103.0`, `magento/module-backend ^102.0`, `magento/module-catalog ^104.0`, `magento/module-catalog-search ^102.0`, `magento/module-catalog-inventory ^100.4`, `magento/module-cms ^104.0`, `magento/module-customer ^103.0`, `magento/module-search ^101.1`, `magento/module-store ^101.1`, `magento/module-config ^101.2`.
@@ -41,7 +41,7 @@ Composer constraints on Magento packages: `magento/framework ^103.0`, `magento/m
 ## Requirements
 
 - Magento Open Source or Adobe Commerce 2.4.4 to 2.4.8
-- PHP 8.1, 8.2, 8.3 or 8.4
+- PHP 8.1, 8.2, 8.3 8.4 or 8.5
 - `mage2kishan/module-core` `^1.0` (module `Panth_Core`; provides the "Panth Extensions" admin menu parent and is loaded before this module)
 - The Magento packages listed under Compatibility
 - A working catalog search index. The module queries the search engine set in `catalog/search/engine` through Magento's own catalog search layer; it does not talk to Elasticsearch or OpenSearch directly and needs no extra search service.
